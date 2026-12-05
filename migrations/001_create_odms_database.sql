@@ -1,0 +1,9 @@
+
+USE [master];
+GO
+
+IF DB_ID(N'ODMS') IS NULL
+BEGIN
+    CREATE DATABASE [ODMS];
+END
+GO
